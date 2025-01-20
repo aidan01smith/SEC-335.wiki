@@ -4,6 +4,6 @@ This page is going to be updated week by week and I will try my best to write ev
 
 Check out the pages:
 
-[Week 1]
+[[Week 1]]
 
 ![cat pog](https://cdn3.emoji.gg/stickers/9601-cat-pog-sticker.png) 
