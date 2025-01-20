@@ -13,10 +13,41 @@ In the first class of the semester, we split off into groups and did an exercise
 
 Our target for experimenting on passive reconnaissance was my old employer, Rock Spot Climbing which was fairly interesting to do since I didn't know some of the information (like IPs and emails) would be so easy to acquire. 
 
-We used the tool theHarvester with the command in a Kali terminal:
+### We used the tool theHarvester with the command in a Kali terminal:
 
 `
 theHarvester -d rockspotclimbing.com -b all > output.txt
 `
 
+This command gave us an entire list of IPs of the various hosts that are owned by the domain
+
+![image](https://github.com/user-attachments/assets/725fd0bc-6005-4d34-be84-d7e41ae32f0d)
+
+
 Next, we leveraged [Netcraft's Site Report](https://sitereport.netcraft.com/) to identify technologies and security systems.
+
+### Here's what we discovered: 
+
+* Applications Used:
+
+```
+    Shopify (supports the gym's ticket/store system)
+    Widget
+    Cloudflare
+```
+
+* Security Systems Used:
+
+```
+    SSL
+    Cloudflare
+    UTF-8 (character encoding)
+    TLS
+```
+
+We also discovered some targets that could be used for social engineering through theHarvester.
+
+![image](https://github.com/user-attachments/assets/a7c53c6e-49b3-448b-8d9e-6f771d9412d3)
+
+We were easily able to look up who some of these people are on [LinkedIn](https://www.linkedin.com/) and figure out where they are from and what positions they are employed into in Rock Spot Climbing. 
+
