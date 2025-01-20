@@ -1,1 +1,5 @@
 Welcome to the SEC-335 wiki!
+
+This page is going to be updated week by week and I will try my best to write everything down as I go!
+
+![cat pog](https://cdn3.emoji.gg/stickers/9601-cat-pog-sticker.png) 
