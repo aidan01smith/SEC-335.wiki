@@ -6,4 +6,7 @@ This week was not filled with anything too technical -- but rather, we discussed
 
 This is for what we went over in class
 
-- Passive Reconnaissance 
+Passive Reconnaissance
+-
+
+ 
