@@ -10,4 +10,6 @@ Check out the pages:
 
 [[Week 3]]
 
+[[Week 4]]
+
 ![cat pog](https://cdn3.emoji.gg/stickers/9601-cat-pog-sticker.png) 
