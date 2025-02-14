@@ -236,17 +236,6 @@ This was an **end-to-end attack simulation**, covering **reconnaissance, exploit
 
 ---
 
-## Tech Journal Links
-
-- **[GitHub Wiki Entry](https://github.com/aidan01smith/SEC-335/wiki/Week-4)**
-- **How version detection was performed**
-- **Using nmaptocsv for scan results**
-- **Executing remote code execution**
-- **Building a password list & brute-force attacks**
-- **Privilege escalation techniques**
-
----
-
 ## Conclusion
 
 This exercise demonstrated the **real-world attack chain**, reinforcing **red team skills** while emphasizing the importance of **patching, monitoring, and securing systems**. Future exercises should focus on **post-exploitation persistence and defense evasion**.
