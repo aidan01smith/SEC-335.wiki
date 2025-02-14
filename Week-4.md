@@ -104,7 +104,7 @@ uname -r
 
 We used `searchsploit` to find applicable privilege escalation exploits:
 ```bash
-searchsploit Linux Kernel 3.10
+searchsploit Linux Kernel <version>
 ```
 
 A **dirty cow exploit (CVE-2016-5195)** was available.
