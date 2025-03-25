@@ -98,7 +98,7 @@ Exploring further, we found a **MediaWiki database** where user credentials were
 hashcat -m 0 -a 0 -o cracked.txt hash.txt /usr/share/wordlists/rockyou.txt
 ```
 
-Tip: The password begins with a lowercase 'p'.
+![image](https://github.com/user-attachments/assets/549ba3a2-dcbf-448f-b27a-f42ac92b61f9)
 
 ---
 
