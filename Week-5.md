@@ -25,7 +25,7 @@ nslookup 10.0.5.21
 
 ### CEWL - Custom Wordlist Generator
 
-`cewl` was used to crawl the `http://10.0.5.21/bios` directory and create a custom wordlist based on unique words present in the bios of Frodo, Pippin, Bilbo, and Samwise. 
+`cewl` was used to crawl the `http://10.0.5.21/bios (this is just the directory that I used to keep all of my wordlists)` directory and create a custom wordlist based on unique words present in the bios of Frodo, Pippin, Bilbo, and Samwise. 
 
 Command used:
 ```
